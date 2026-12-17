@@ -3,7 +3,11 @@ Jenner Analytics compute the three stocks with best and worst mean compound grow
     /*---
     c:/utl/jnr-jenner-analytics-compute-the-three-stocks-with-best-and-worst-mean-compound-growth-rates.sas
     ---*/
-
+    
+    Original Solution in a post on SAS-L by
+    ted.j.conway@GMAIL.COM
+    https://listserv.uga.edu/scripts/wa-UGA.exe?A2=SAS-L;40256d61.2612A&S=
+ 
     Jenner Analytics compute the three stocks with best and worst mean compound growth rates
 
     Example of integrating SQL with Jenner macro language
